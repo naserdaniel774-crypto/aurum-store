@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-warm-black text-ivory overflow-x-hidden;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  ::selection {
+    @apply bg-muted-gold text-warm-black;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-warm-black;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-gold rounded-full;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-8 py-4 bg-ivory text-warm-black text-xs font-medium tracking-ultra uppercase transition-all duration-300 hover:bg-muted-gold hover:text-warm-black;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-8 py-4 border border-ivory text-ivory text-xs font-medium tracking-ultra uppercase transition-all duration-300 hover:bg-ivory hover:text-warm-black;
+  }
+
+  .section-label {
+    @apply text-muted-gold text-xs tracking-ultra uppercase font-mono;
+  }
+
+  .heading-display {
+    font-family: 'Playfair Display', Georgia, serif;
+    @apply font-bold leading-none tracking-tight;
+  }
+}
+
+@layer utilities {
+  .clip-diagonal {
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
